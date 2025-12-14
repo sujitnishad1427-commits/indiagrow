@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>India Grow</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 10px;
+      background-color: white;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #000;
+      min-height: 100vh;
+      border: 6px solid gold;
+      box-sizing: border-box;
+    }h1 {
+  text-align: center;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* -------- Registration Page -------- */
+#register {
+  max-width: 320px;
+  margin: 40px auto;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  padding: 8px 4px;
+  margin-top: 5px;
+  border: none;
+  border-bottom: 3px solid gold;
+  font-size: 15px;
+  font-weight: 600;
+  outline: none;
+}
+
+.privacy {
+  margin-top: 15px;
+  font-weight: 700;
+}
+
+button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 10px;
+  background-color: gold;
+  color: black;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* -------- Home Page -------- */
+#home {
+  display: none;
+  min-height: 80vh;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 40px;
+}
+
+.card {
+  width: 150px;
+  height: 120px;
+  border: 4px solid gold;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+}
+
+.title {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.sub {
+  text-decoration: underline;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 10px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 0;
+  border-top: 4px solid gold;
+  font-weight: 700;
+  background: white;
+}
+
+.active {
+  text-decoration: underline;
+}
+
+  </style>
+</head>
+<body>  <!-- REGISTRATION PAGE -->  <div id="register">
+    <h1>India Grow</h1><form onsubmit="openHome(); return false;">
+  <label>Phone No.</label>
+  <input type="tel" required>
+
+  <label>Email</label>
+  <input type="email" required>
+
+  <label>Set Password</label>
+  <input type="password" required>
+
+  <label>Confirm Password</label>
+  <input type="password" required>
+
+  <label>Age</label>
+  <input type="number" min="18" required>
+
+  <div class="privacy">
+    <input type="checkbox" required> I accept Privacy Policy
+  </div>
+
+  <button type="submit">Submit</button>
+</form>
+
+  </div>  <!-- HOME PAGE -->  <div id="home">
+    <h1>India Grow</h1><div class="cards">
+  <div class="card">
+    <div class="title">1 VS 1</div>
+    <div class="sub">Grow</div>
+  </div>
+
+  <div class="card">
+    <div class="title">1 VS 10</div>
+    <div class="sub">Grow</div>
+  </div>
+</div>
+
+<div class="bottom-nav">
+  <div class="active">Home</div>
+  <div>History</div>
+  <div>Rules</div>
+  <div>Wallet</div>
+</div>
+
+  </div>  <script>
+    function openHome() {
+      document.getElementById('register').style.display = 'none';
+      document.getElementById('home').style.display = 'block';
+    }
+  </script></body>
+  </html>
